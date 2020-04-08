@@ -5,3 +5,5 @@ Welcome to the otomad-songs wiki!
 簡単でしょう？ツイートもできますし。
 ### 注意事項
 Chrome でしか動作しないんだよね。仕方ないね。
+### 結果
+[こ↑こ↓](Results)
